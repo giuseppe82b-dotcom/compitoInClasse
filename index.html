@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Compito in Classe</title>
+    <link rel="stylesheet" href="style-alunno.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Compito in Classe</h1>
+        <p>Carica il file domande.txt per iniziare.</p>
+        <input type="file" id="fileInput" accept=".txt">
+        
+        <div id="domandeContainer" style="display:none;">
+            <div id="domandeList"></div>
+            <button id="consegnaBtn">Consegna</button>
+        </div>
+
+        <div id="feedbackContainer" style="display:none;">
+            <h2>Risultati</h2>
+            <div id="correzioni"></div>
+            <button id="scaricaReportBtn">Scarica Report</button>
+        </div>
+    </div>
+
+    <script src="script-alunno.js"></script>
+
+</body>
+</html>
